@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Go to the shopping",
+        "description": "Buy cloths for parents",
+        "priority": "low",
+        "due_date": "2025-04-30"
+    },
+    {
+        "name": "Do the homeworks",
+        "description": "Solve maths problems",
+        "priority": "medium",
+        "due_date": "2025-04-29"
+    },
+    {
+        "name": "Go to the gym",
+        "description": "Do workouts properly",
+        "priority": "high",
+        "due_date": "2025-05-01"
+    },
+    {
+        "name": "Clean the house",
+        "description": "Clean the kitchen",
+        "priority": "low",
+        "due_date": "2025-04-12"
+    }
+]
