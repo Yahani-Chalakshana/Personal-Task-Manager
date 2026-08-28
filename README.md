@@ -55,7 +55,7 @@ This repository focuses on the **Stage 3 and Stage 4 implementations**.
 
 ---
 
-# Stage 4 – Tkinter GUI
+## Stage 4 – Tkinter GUI
 
 Stage 4 extends the task manager by introducing a graphical user interface using Python's **Tkinter** library.
 
@@ -369,6 +369,4 @@ This project was developed as an academic coursework submission.
 
 **Yahani Chalakshana Dissanayake**
 
-BSc (Hons) Computer Science
-Informatics Institute of Technology (IIT), Sri Lanka
-University of Westminster
+BSc (Hons) Computer Science Undergraduate
